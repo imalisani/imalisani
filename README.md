@@ -112,11 +112,19 @@ These are working portfolio projects with intentionally bounded scope, not produ
 
 ---
 
-### Education & continuous learning
+### 06 / EDUCATION & CONTINUOUS LEARNING
+
+**Education**
 
 - **Systems Engineering** — Universidad Tecnológica Nacional (UTN), Santa Fe · in progress
-- **Selenium with Python and Pytest** — Free Range Testers, 2026
-- **Mastering Playwright with TypeScript** — Udemy, 2025
+
+**Courses & certificates**
+
+- **Selenium with Python and Pytest** — Free Range Testers · 2026
+- **Mastering Playwright with TypeScript** — Udemy · 2025
+- **Operación Ethical Hacker** — Hacker Mentor, Cybersecurity Academy · Oct 2026 · 8-hour training, certificate of participation
+- **Defensive Security: OWASP as a Framework** (*Seguridad defensiva: OWASP como framework*) — LinkedIn Learning · Oct 2026 · Course completion
+- **Soft Skills** (*Curso de Habilidades Blandas*) — Franco Pisso · Mar 2026 · 2-hour course, assessment passed
 
 ---
 
