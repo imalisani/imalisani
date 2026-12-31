@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  Santa Fe, Argentina · Spanish (native) · English (C1)<br>
+  Argentina · Spanish (native) · English (C1)<br>
   <strong>Open to opportunities — remote or hybrid</strong>
 </p>
 
@@ -116,7 +116,7 @@ These are working portfolio projects with intentionally bounded scope, not produ
 
 **Education**
 
-- **Systems Engineering** — Universidad Tecnológica Nacional (UTN), Santa Fe · in progress
+- **Systems Engineering** — Universidad Tecnológica Nacional (UTN) · in progress
 
 **Courses & certificates**
 
