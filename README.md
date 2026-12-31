@@ -1,92 +1,131 @@
-<h1>Irina Malisani</h1>
-<h3>Quality Engineer · Agentic Quality Engineering</h3>
+<h1 align="center">
+  <img src="assets/readme/banner.svg" alt="Irina Malisani — Senior QA Engineer. Quality Engineering, Test Automation, Agentic QA and Harness Engineering." width="100%">
+</h1>
 
-I work on quality before there is anything to test, and I build AI agents that carry
-test design criteria — so the reasoning behind a good test case lives somewhere
-reusable instead of inside each person's prompt.
+<p align="center"><strong>Senior QA Engineer</strong> · Playwright / TypeScript · Selenium / Python · Agentic QA</p>
 
-[LinkedIn](https://linkedin.com/in/imalisani) · Santa Fe, Argentina · ES / EN (B2+)
+<p align="center">
+  <a href="https://irina-malisani.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/imalisani/">LinkedIn</a> ·
+  <a href="https://imalisani.github.io/qa-agents-demo/">Allure Evidence</a>
+</p>
+
+<p align="center">
+  Argentina · Spanish (native) · English (C1)<br>
+  <strong>Open to opportunities — remote or hybrid</strong>
+</p>
+
+I have 5+ years of professional QA experience in SaaS logistics, combining functional and exploratory testing, web/API/mobile automation and reusable QA agent workflows.
 
 ---
 
-### How I work
+### 01 / PROFESSIONAL IMPACT
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/impact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/impact-light.svg">
+  <img src="assets/readme/impact-light.svg" alt="Professional impact: 5+ years in QA; approximately 90% of features with test plans before implementation; approximately 25% of tested tasks returned to development with defects before release." width="100%">
+</picture>
+
+**QA Engineer · SimpliRoute** — Jan 2021 – Jul 2026  
+3–6 features validated per week · One-day average QA turnaround
+
+---
+
+### 02 / ENGINEERING PHILOSOPHY
 
 **Quality starts at refinement, not at regression.**
-At Simpliroute I kept test plans ready for **~90% of features before implementation**,
-written as Gherkin acceptance criteria and discussed with Product Managers and
-developers while the requirement was still changeable.
+
+At SimpliRoute, I prepared risk-based test plans and Gherkin acceptance criteria with Product and Engineering before implementation.
 
 **Agents should decide, not just generate.**
-I built a QA agent that takes a **GitHub PR and a test plan**, compares what the
-developer actually implemented against what the plan covered, and evaluates what is
-worth automating, what is not, and what falls out of scope. It ran on every PR and
-lives in the QA team's repository.
 
-I also built the **reusable skills** that fed two other agents — a critical-thinking
-skill and skills based on ISTQB test design techniques (Equivalence Partitioning,
-Boundary Value Analysis). Both the test-plan generation agent and the plan review agent
-invoke them, so test design criteria became shared infrastructure rather than
-individual improvisation.
-
-That workflow now has a public, bilingual [Agentic QA Lab](https://irina-malisani.vercel.app/agentic-qa-lab):
-an interactive walkthrough from an ambiguous user story to traceable Gherkin scenarios,
-Playwright UI and API tests, and a final decision backed by [Allure execution evidence](https://imalisani.github.io/qa-agents-demo/).
-
-**Testing is a gate, not a formality.**
-Validating 3–6 features per week with a one-day average QA turnaround, **~25% of the
-tasks I tested went back to development** with defects found before release.
+I contributed to QA agent adoption by building a PR-analysis agent that compared implemented changes against test plans, assessed what was worth automating and identified out-of-scope work. It ran on PRs in the QA workflow. I also created reusable critical-thinking and ISTQB-based test design skills (equivalence partitioning and boundary value analysis) for the test-plan generation and review agents.
 
 **Automation is coverage only if someone maintains it.**
-Maintained and extended the Playwright + TypeScript regression suite (~3 years) and
-built Postman API automation. When team capacity allowed, I started **mobile automation
-with Appium from scratch** — structure, environment configuration and first flows.
+
+I maintained and extended the Playwright + TypeScript regression suite, automated APIs with Postman, and started mobile automation with Appium from scratch — framework structure, environment and initial flows.
 
 ---
 
-### Repositories
+### 03 / FEATURED PROJECT
 
-| Repository | What it is | Status |
-|---|---|---|
-| [playwright-portfolio-typescript](https://github.com/imalisani/playwright-portfolio-typescript) | Playwright + TypeScript suite — Page Object Model, CI workflow, execution evidence | 🚧 active |
-| [selenium-portfolio-python](https://github.com/imalisani/selenium-portfolio-python) | Selenium + Python + Pytest suite | 🚧 active |
-| [irina-malisani.vercel.app](https://irina-malisani.vercel.app/) | Bilingual portfolio and knowledge hub — QA workflow, Gherkin test cases, Agentic QA Lab | 🚧 active |
-| [qa-agents-demo](https://github.com/imalisani/qa-agents-demo) | QA agent system — risk analysis, traceable test design, Playwright UI/API automation, Allure evidence | 🚧 active |
-| [appium-android-delivery-demo](https://github.com/imalisani/appium-android-delivery-demo) | Android proof-of-delivery demo with Appium, Python and Pytest. Covers missing photos, denied camera permission and persistence after reopening. [Gherkin scenarios](https://github.com/imalisani/appium-android-delivery-demo/blob/main/docs/proof-of-delivery.feature) · [3 tests passed on Android 14](https://github.com/imalisani/appium-android-delivery-demo/actions/runs/43208306966) | 🚧 active |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/featured-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/featured-light.svg">
+  <img src="assets/readme/featured-light.svg" alt="QA Agents Lab — Agentic Quality Engineering. From ambiguous requirements to evidence-based quality decisions: requirements, risk analysis, automation, and evidence. TypeScript, Playwright, LangGraph proof of concept, and Allure." width="100%">
+</picture>
 
-Where this is going: an open set of quality engineering artifacts — test plans, bug
-reports, and QA agents with evaluation — plus an automation layer where the tool is an
-interchangeable adapter rather than the architecture itself.
+[**View repository ↗**](https://github.com/imalisani/qa-agents-demo) · [**Live Allure evidence ↗**](https://imalisani.github.io/qa-agents-demo/) · [Interactive walkthrough](https://irina-malisani.vercel.app/agentic-qa-lab) · [Evidence pack](https://imalisani.github.io/qa-agents-demo/qa-evidence.json)
 
-Statuses are honest on purpose. I would rather show something being built than five
-repositories marked as finished.
+My independent, public engineering lab explores how to make QA workflows controlled, testable and auditable. It covers Playwright UI/API, PostgreSQL data integrity, integration and resilience, accessibility, security-focused testing, k6 performance and CI quality gates.
 
----
+<details>
+  <summary><strong>Harness Engineering · LangGraph PoC</strong></summary>
 
-### Stack
+**Harness engineering — controlled research.** A separate [LangGraph proof of concept](https://github.com/imalisani/qa-agents-demo/blob/main/docs/harness-poc/LANGGRAPH_POC.md) exercises shared contracts, agent handoffs, scoped execution, human approval, checkpoints, recovery and evidence validation using a simulated provider and a synthetic operation. [ADR-011](https://github.com/imalisani/qa-agents-demo/blob/main/docs/architecture/adr/ADR-011.md) records the choice of LangGraph.js / TypeScript as the primary runtime; Python remains a comparative implementation. The [validation protocol and limitations](https://github.com/imalisani/qa-agents-demo/blob/main/docs/harness-poc/VALIDATION_RESULTS.md) document the 28-case corpus and eight mutation controls.
 
-**Automation** Playwright · Selenium · Cypress · Appium · Pytest
-**API & Performance** Postman · JMeter · K6
-**Testing** Functional · Exploratory · Regression · Smoke · Integration · API · Web · Mobile · E2E · Risk analysis
-**Test Management** Jira · Xray · TestRail · Zephyr · Notion · Jam.dev
-**Languages** JavaScript · TypeScript · Python · SQL
-**Data** PostgreSQL · MongoDB
-**Practices** Agile / Scrum · Gherkin · Shift-left · ISTQB test design techniques
-**AI for QA** Claude Code · Cursor · GitHub Copilot · MCP (Playwright, GitHub, Notion) · QA agent design · reusable agent skills
-**Platform** Next.js · React · Vercel · Vercel Analytics · Git · GitHub Actions · GitHub Pages · Docker
+</details>
 
 ---
 
-### Background
+### 04 / SELECTED PROJECTS
 
-**QA Engineer @ Simpliroute** — SaaS logistics platform · Jan 2022 – Jul 2026
-Started as an intern in manual testing and grew into test strategy, automation and
-agent design on the same product.
+**[Playwright + TypeScript ↗](https://github.com/imalisani/playwright-portfolio-typescript)**  
+Cross-browser automation, Page Object Model, Gherkin test plans and accessibility checks.  
+[Test plan](https://github.com/imalisani/playwright-portfolio-typescript/blob/main/docs/test-plan-login.md) · [CI](https://github.com/imalisani/playwright-portfolio-typescript/actions)
 
-**Systems Engineering** — Universidad Tecnológica Nacional (UTN), Santa Fe · in progress
-**Selenium with Python and Pytest** — Free Range Testers, 2026
-**Mastering Playwright with TypeScript** — Udemy, 2025
+**[Selenium + Python / Java ↗](https://github.com/imalisani/selenium-portfolio-python)**  
+Pytest and JUnit suites, explicit waits, cross-framework design choices and checkout regression.  
+[Design decisions](https://github.com/imalisani/selenium-portfolio-python/tree/main/docs/decisions) · [CI](https://github.com/imalisani/selenium-portfolio-python/actions)
+
+**[Appium · Android ↗](https://github.com/imalisani/appium-android-delivery-demo)**  
+Proof of delivery with Python and Java; camera permission, photo attachment and persistence after reopening.  
+[Gherkin](https://github.com/imalisani/appium-android-delivery-demo/blob/main/docs/proof-of-delivery.feature) · [CI](https://github.com/imalisani/appium-android-delivery-demo/actions/workflows/android-appium.yml)
+
+**[Bilingual portfolio ↗](https://irina-malisani.vercel.app/)**  
+Quality engineering case studies, technical writing and interactive Agentic QA Lab.
+
+These are working portfolio projects with intentionally bounded scope, not production systems. Each repository documents current coverage, evidence and limitations.
 
 ---
 
-<sub>Open to Quality Engineering roles — remote or hybrid.
-Reach me on <a href="https://linkedin.com/in/imalisani">LinkedIn</a>.</sub>
+### 05 / TECHNICAL EXPERTISE
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/readme/icons/playwright.svg" width="44" height="44" alt="Playwright logo"><br><strong>Playwright</strong></td>
+    <td align="center"><img src="assets/readme/icons/selenium.svg" width="44" height="44" alt="Selenium logo"><br><strong>Selenium</strong></td>
+    <td align="center"><img src="assets/readme/icons/typescript.svg" width="44" height="44" alt="TypeScript logo"><br><strong>TypeScript</strong></td>
+    <td align="center"><img src="assets/readme/icons/python.svg" width="44" height="44" alt="Python logo"><br><strong>Python</strong></td>
+    <td align="center"><img src="assets/readme/icons/appium.png" width="44" height="44" alt="Appium logo"><br><strong>Appium</strong></td>
+  </tr>
+</table>
+
+**Automation** — Playwright · Selenium · Appium · Cypress · Pytest  
+**Programming & data** — TypeScript · JavaScript · Python · SQL · PostgreSQL · MongoDB · Java (portfolio projects)  
+**API & performance** — Postman · JMeter · k6  
+**CI/CD & evidence** — Git · GitHub Actions · Jenkins · Docker · Allure  
+**Quality strategy** — Shift-left · Risk-based testing · Gherkin · ISTQB design techniques · Functional, exploratory, regression, smoke, integration and E2E testing  
+**AI & agentic workflows** — QA agent design · Reusable skills · LangGraph (PoC) · MCP · Claude Code · GitHub Copilot · Cursor  
+**Test management** — Jira · Xray · TestRail · Zephyr · Notion · Jam.dev
+
+---
+
+### 06 / EDUCATION & CONTINUOUS LEARNING
+
+**Education**
+
+- **Systems Engineering** — Universidad Tecnológica Nacional (UTN) · in progress
+
+**Courses & certificates**
+
+- **Selenium with Python and Pytest** — Free Range Testers · 2026
+- **Mastering Playwright with TypeScript** — Udemy · 2025
+- **Operación Ethical Hacker** — Hacker Mentor, Cybersecurity Academy · Oct 2026 · 8-hour training, certificate of participation
+- **Defensive Security: OWASP as a Framework** (*Seguridad defensiva: OWASP como framework*) — LinkedIn Learning · Oct 2026 · Course completion
+- **Soft Skills** (*Curso de Habilidades Blandas*) — Franco Pisso · Mar 2026 · 2-hour course, assessment passed
+
+---
+
+**Let's talk about quality engineering.** [LinkedIn](https://www.linkedin.com/in/imalisani/) · [Portfolio](https://irina-malisani.vercel.app/)

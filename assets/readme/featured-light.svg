@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="310" viewBox="0 0 1120 310" role="img" aria-labelledby="title desc">
+  <title id="title">QA Agents Lab — Agentic Quality Engineering</title>
+  <desc id="desc">From ambiguous requirements to evidence-based quality decisions: requirements, risk analysis, automation, and evidence. TypeScript, Playwright, LangGraph proof of concept, and Allure.</desc>
+  <rect x="1" y="1" width="1118" height="308" rx="18" fill="#faf9fd" stroke="#d8d3e3" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="28" y="39" fill="#7047c5" font-size="16" font-weight="700" letter-spacing="1.5">AGENTIC QUALITY ENGINEERING</text>
+    <text x="27" y="80" fill="#1f2328" font-size="38" font-weight="700" letter-spacing="-.7">QA Agents Lab</text>
+    <text x="28" y="113" fill="#505966" font-size="21">From ambiguous requirements to evidence-based quality decisions.</text>
+  </g>
+  <g stroke="#8159ce" stroke-width="2" stroke-opacity=".65" stroke-dasharray="4 7" fill="none">
+    <path d="M197 174 H399"/>
+    <path d="M457 174 H659"/>
+    <path d="M717 174 H919"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <circle cx="168" cy="174" r="28" fill="#f2ebff" stroke="#8159ce" stroke-width="1.5"/>
+    <text x="168" y="181" fill="#7047c5" font-size="19" font-weight="700">01</text>
+    <text x="168" y="224" fill="#1f2328" font-size="20">Requirements</text>
+    <circle cx="428" cy="174" r="28" fill="#f2ebff" stroke="#8159ce" stroke-width="1.5"/>
+    <text x="428" y="181" fill="#7047c5" font-size="19" font-weight="700">02</text>
+    <text x="428" y="224" fill="#1f2328" font-size="20">Risk analysis</text>
+    <circle cx="688" cy="174" r="28" fill="#f2ebff" stroke="#8159ce" stroke-width="1.5"/>
+    <text x="688" y="181" fill="#7047c5" font-size="19" font-weight="700">03</text>
+    <text x="688" y="224" fill="#1f2328" font-size="20">Automation</text>
+    <circle cx="948" cy="174" r="28" fill="#f2ebff" stroke="#8159ce" stroke-width="1.5"/>
+    <text x="948" y="181" fill="#7047c5" font-size="19" font-weight="700">04</text>
+    <text x="948" y="224" fill="#1f2328" font-size="20">Evidence</text>
+  </g>
+  <path d="M28 250 H1092" stroke="#d8d3e3" stroke-width="1"/>
+  <text x="28" y="282" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#505966">TypeScript · Playwright · LangGraph (PoC) · Allure</text>
+</svg>

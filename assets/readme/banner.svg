@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" role="img" aria-labelledby="title desc">
+  <title id="title">Irina Malisani — Senior QA Engineer</title>
+  <desc id="desc">An editorial violet banner, with an abstract network of interconnected nodes representing quality engineering.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18151f"/>
+      <stop offset="1" stop-color="#34254e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#9271df" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#9271df" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 H 0 V 28" fill="none" stroke="#cabaf4" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1118" height="250" rx="18" fill="url(#background)" stroke="#8065a8" stroke-opacity=".65"/>
+  <rect x="1" y="1" width="1118" height="250" rx="18" fill="url(#glow)"/>
+  <path d="M650 15 H1102 V237 H650Z" fill="url(#grid)"/>
+  <g fill="none" stroke="#b8a1eb" stroke-width="1">
+    <circle cx="887" cy="126" r="94" stroke-opacity=".11"/>
+    <circle cx="887" cy="126" r="71" stroke-opacity=".15" stroke-dasharray="2 7"/>
+    <path d="M725 126 780 54 887 81 1000 48 1064 126 1000 203 887 170 780 198Z" stroke-opacity=".26"/>
+    <path d="M725 126 887 126 1064 126 M780 54 887 126 1000 203 M780 198 887 126 1000 48 M887 81V170" stroke-opacity=".62"/>
+    <path d="M780 54 887 81 887 170 780 198 M887 81 1000 48 1064 126 1000 203 887 170" stroke-opacity=".35"/>
+    <path d="M707 126h-35 M1083 126h19" stroke-opacity=".25" stroke-dasharray="3 5"/>
+  </g>
+  <g fill="#302445" stroke="#9675d8" stroke-width="1.5">
+    <circle cx="725" cy="126" r="6"/><circle cx="780" cy="54" r="7"/>
+    <circle cx="780" cy="198" r="7"/><circle cx="1000" cy="48" r="7"/>
+    <circle cx="1000" cy="203" r="7"/><circle cx="1064" cy="126" r="6"/>
+    <circle cx="887" cy="81" r="5"/><circle cx="887" cy="170" r="5"/>
+  </g>
+  <circle cx="887" cy="126" r="17" fill="#a78bfa" fill-opacity=".17" stroke="#a78bfa" stroke-opacity=".7"/>
+  <circle cx="887" cy="126" r="7.5" fill="#d6c6ff"/>
+  <path d="M62 60V192" stroke="#b59aef" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="84" y="88" fill="#c9b5fa" font-size="15" font-weight="700" letter-spacing="3">SENIOR QA ENGINEER</text>
+    <text x="82" y="145" fill="#f7f3fc" font-size="53" font-weight="700" letter-spacing="-1.8">Irina Malisani</text>
+    <text x="84" y="177" fill="#d9cdea" font-size="19">Quality Engineering · Test Automation</text>
+    <text x="84" y="204" fill="#c9b5fa" font-size="19">Agentic QA · Harness Engineering</text>
+  </g>
+</svg>

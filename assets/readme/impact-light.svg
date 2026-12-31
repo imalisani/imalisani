@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="157" viewBox="0 0 1120 157" role="img" aria-labelledby="title desc">
+  <title id="title">Professional impact</title>
+  <desc id="desc">5+ years in QA; approximately 90 percent of features had test plans before implementation; approximately 25 percent of tested tasks returned to development with defects before release.</desc>
+  <rect width="1120" height="157" rx="9" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="187" y="64" fill="#7047c5" font-size="47" font-weight="700" letter-spacing="-1">5+</text>
+    <text x="187" y="99" fill="#505966" font-size="21">Years in QA</text>
+    <text x="560" y="64" fill="#7047c5" font-size="47" font-weight="700" letter-spacing="-1">~90%</text>
+    <text x="560" y="99" fill="#505966" font-size="21">Features with test plans</text>
+    <text x="560" y="124" fill="#505966" font-size="21">before implementation</text>
+    <text x="933" y="64" fill="#7047c5" font-size="47" font-weight="700" letter-spacing="-1">~25%</text>
+    <text x="933" y="99" fill="#505966" font-size="21">Tested tasks returned</text>
+    <text x="933" y="124" fill="#505966" font-size="21">with defects before release</text>
+  </g>
+</svg>
